@@ -54,3 +54,11 @@ The script collects nothing, phones nowhere, and requests no special permissions
 ## License
 
 [MIT](LICENSE) © 2026 Sean Shaffer
+
+## Inspect from the terminal
+
+    node inspect.mjs
+
+Prints the bundled alert settings and script metadata as JSON and checks
+JavaScript syntax without executing the userscript. It does not open the site,
+read browser state, or reproduce the browser-only behavior.
